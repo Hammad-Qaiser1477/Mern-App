@@ -1,0 +1,46 @@
+.display-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.display-container h2 {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  color: #6a11cb;
+  margin-bottom: 30px;
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.2);
+}
+
+.table-container {
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.MuiTableHead-root {
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+}
+
+.MuiTableCell-head {
+  color: #fff;
+  font-weight: 600;
+  font-size: 16px;
+  text-align: center;
+}
+
+.MuiTableBody-root .MuiTableRow-root {
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.MuiTableBody-root .MuiTableRow-root:hover {
+  background-color: rgba(255, 235, 59, 0.2);
+  transform: scale(1.02);
+}
+
+.MuiTableCell-root {
+  text-align: center;
+  font-size: 15px;
+  font-weight: 500;
+}

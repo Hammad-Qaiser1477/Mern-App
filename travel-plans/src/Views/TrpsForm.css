@@ -1,0 +1,45 @@
+.form-container {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  max-width: 900px;
+  margin: 40px auto;
+  color: #fff;
+}
+
+.form-container h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 32px;
+  font-weight: 700;
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.3);
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.form-row .MuiTextField-root {
+  flex: 1 1 200px;
+  background: #fff;
+  border-radius: 12px;
+}
+
+.add-button {
+  font-weight: 600;
+  padding: 10px 25px;
+  border-radius: 30px;
+  transition: all 0.4s ease;
+}
+
+.add-button:hover {
+  transform: scale(1.1) rotate(-2deg);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    background: #9e9223;
+  color: #000;
+}
